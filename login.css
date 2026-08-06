@@ -1,0 +1,23 @@
+*{
+  background-image: url('banner.png');  
+}
+.card{
+    align-content: center;
+}
+.container {
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+  min-height: 100vh;        
+  background-color: #f0f2f5;
+  margin: 0;
+}
+.card {
+  width: 320px;
+  background-color: #ffffff;
+  border-radius: 12px;       
+}
+.b{
+    align-content: center;
+    background-color: #00a6ff
+}
